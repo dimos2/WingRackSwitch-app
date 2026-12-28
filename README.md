@@ -9,6 +9,8 @@ Free app for Windows and macOS. No MIDI setup, no loopMIDI. The interface is in 
 **[Download the latest version](https://github.com/dimos2/WingRackSwitch-app/releases/latest)** · [По-русски](#по-русски)
 
 > Early version. Try it with your own console and session before you use it at a show. See [What has been tested](#what-has-been-tested).
+>
+> **You use it at your own risk.** The app comes with no warranty, and the author is not responsible for any damage or loss, including problems at a show, lost settings or damaged files. Back up your WING shows, SuperRack sessions and REAPER projects first.
 
 ## What it does
 
@@ -77,6 +79,8 @@ Open an [issue](https://github.com/dimos2/WingRackSwitch-app/issues) with your W
 5. На вкладке **Патч** отметьте, какой канал открывает какой рэк.
 
 Это ранняя версия: проверьте её на своём пульте до концерта.
+
+**Вы пользуетесь программой на свой риск.** Она предоставляется «как есть», без гарантий. Автор не несёт ответственности за любой ущерб, включая сбои на концерте, потерю настроек и повреждение файлов. Заранее сделайте копии шоу WING, сессий SuperRack и проектов REAPER.
 
 ## Build from source
 
