@@ -1,0 +1,25 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!-- Dark is the base theme. Text tokens are ≥ 4.5:1 on Bg; AccentSolid is ≥ 4.5:1 under white. -->
+    <SolidColorBrush x:Key="Bg" Color="#121417"/>
+    <SolidColorBrush x:Key="Surface" Color="#1A1D21"/>
+    <SolidColorBrush x:Key="Panel2" Color="#23272C"/>
+    <SolidColorBrush x:Key="Line" Color="#2C3036"/>
+    <SolidColorBrush x:Key="LineSoft" Color="#14FFFFFF"/>
+    <SolidColorBrush x:Key="BtnBorder" Color="#3A3F46"/>
+    <SolidColorBrush x:Key="FieldBorder" Color="#4A5058"/>
+    <SolidColorBrush x:Key="SwitchOff" Color="#6B7178"/>
+    <SolidColorBrush x:Key="Popover" Color="#1E2226"/>
+    <SolidColorBrush x:Key="Text" Color="#E8EAED"/>
+    <SolidColorBrush x:Key="Muted" Color="#A3A9B1"/>
+    <SolidColorBrush x:Key="Muted2" Color="#868D96"/>
+    <SolidColorBrush x:Key="Accent" Color="#4CC2B0"/>
+    <SolidColorBrush x:Key="AccentSolid" Color="#1B7A6E"/>
+    <SolidColorBrush x:Key="AccentTint" Color="#264CC2B0"/>
+    <SolidColorBrush x:Key="OnAccent" Color="#FFFFFF"/>
+    <SolidColorBrush x:Key="Red" Color="#F0605A"/>
+    <SolidColorBrush x:Key="RedTint" Color="#66F0605A"/>
+    <SolidColorBrush x:Key="Green" Color="#5CCB75"/>
+    <SolidColorBrush x:Key="GreenTint" Color="#595CCB75"/>
+    <SolidColorBrush x:Key="Amber" Color="#E9A23B"/>
+</ResourceDictionary>

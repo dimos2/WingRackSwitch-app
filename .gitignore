@@ -1,0 +1,12 @@
+bin/
+obj/
+*.user
+.vs/
+.DS_Store
+dist/
+publish/
+
+# Traffic captures contain addresses from the local network.
+capture/
+*.pcap
+*.pcapng

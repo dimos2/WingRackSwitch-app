@@ -1,0 +1,45 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <!-- Only for the tray icon (System.Windows.Forms.NotifyIcon). -->
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- Allows building on macOS/Linux; the app itself runs only on Windows. -->
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <AssemblyName>WingRackSwitch</AssemblyName>
+    <RootNamespace>WingRackSwitch</RootNamespace>
+    <Version>0.4.0</Version>
+    <Copyright>Copyright (c) 2026 Dmitry. All rights reserved.</Copyright>
+    <!-- Drawn by tools/icon/make-icons.swift. -->
+    <ApplicationIcon>Resources\AppIcon.ico</ApplicationIcon>
+    <!-- A single-file exe carries SQLite's native e_sqlite3.dll inside instead of next to it. -->
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Resources\AppIcon.ico" />
+    <Resource Include="Resources\TrayIcon.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- WinForms global usings clash with WPF type names (Application, Button, …). -->
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+    <!-- WPF leaves System.IO out of implicit usings (System.IO.Path vs Shapes.Path). -->
+    <Using Include="System.IO" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="WingRackSwitch.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- .sprk sessions of SuperRack are SQLite databases (REAPER ⇄ SuperRack tab). -->
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.11" />
+  </ItemGroup>
+
+</Project>

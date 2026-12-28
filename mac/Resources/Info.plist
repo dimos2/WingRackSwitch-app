@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleShortVersionString</key>
+	<string>0.4.0</string>
+	<key>CFBundleVersion</key>
+	<string>4</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.github.dimos2.WingRackSwitch</string>
+	<key>CFBundleName</key>
+	<string>WingRackSwitch</string>
+	<key>CFBundleDisplayName</key>
+	<string>WING → SuperRack</string>
+	<key>CFBundleExecutable</key>
+	<string>WingRackSwitch</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>ru</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>13.0</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.music</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Нужен доступ к локальной сети, чтобы получать сообщения от пульта WING и управлять Waves SuperRack по ProLink.</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>© 2026 Dmitry. Все права защищены.</string>
+</dict>
+</plist>
